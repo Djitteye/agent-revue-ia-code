@@ -8,9 +8,13 @@ Automatiser l'audit des Pull Requests (Python, Java, C/C++, JavaScript) sur troi
 
 ## 2. Architecture et Fonctionnement
 ```mermaid
-flowchart LR
-    A[Développeur ouvre une PR] --> B[GitHub Actions déclenché]
-    B --> C[Script Python extrait le git diff]
-    C --> D[Envoi à l'API IA]
-    D --> E[Publication du rapport en commentaire]
+## 2. Architecture et Fonctionnement
+```mermaid
+flowchart TD
+    A["👨‍💻 Développeur<br/>Ouvre une Pull Request"] --> B["⚙️ GitHub Actions<br/>Déclenche le workflow"]
+    B --> C["🐍 Script Python<br/>Extrait le git diff"]
+    C --> D["🧠 API Gemini<br/>Analyse Sécurité, Optims & Tests"]
+    D --> E["💬 GitHub PR<br/>Publie le rapport en commentaire"]
+```
+
 ```
